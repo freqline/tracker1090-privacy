@@ -1,0 +1,184 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Privacy Policy &amp; Legal - Tracker 1090 by Freqline</title>
+  <style>
+    :root {
+      --bg: #071222;
+      --card: #0e1e36;
+      --border: #1d3557;
+      --text: #e8f1fb;
+      --muted: #9eb7d2;
+      --accent: #38bdf8;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Inter, Helvetica, Arial, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.65;
+      padding: 32px 16px 64px;
+    }
+    .wrap {
+      max-width: 820px;
+      margin: 0 auto;
+    }
+    header {
+      padding-bottom: 20px;
+      border-bottom: 1px solid var(--border);
+      margin-bottom: 28px;
+    }
+    .brand h1 {
+      margin: 0 0 4px;
+      font-size: 1.75rem;
+      letter-spacing: -0.02em;
+    }
+    .brand p {
+      margin: 0;
+      color: var(--muted);
+      font-size: 0.95rem;
+    }
+    section {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 14px;
+      padding: 22px 24px;
+      margin-bottom: 16px;
+    }
+    h2 {
+      margin: 0 0 10px;
+      font-size: 1.15rem;
+      color: var(--accent);
+    }
+    p, li { color: var(--text); font-size: 0.96rem; }
+    ul { margin: 8px 0 0; padding-left: 20px; }
+    li { margin-bottom: 6px; }
+    code {
+      background: rgba(56, 189, 248, 0.12);
+      color: #bae6fd;
+      padding: 2px 6px;
+      border-radius: 5px;
+      font-size: 0.88rem;
+    }
+    a { color: var(--accent); text-decoration: none; }
+    a:hover { text-decoration: underline; }
+    footer {
+      text-align: center;
+      margin-top: 32px;
+      color: var(--muted);
+      font-size: 0.88rem;
+    }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <header>
+      <div class="brand">
+        <h1>Tracker 1090 - Privacy Policy &amp; Legal</h1>
+        <p>Developer: <strong>Freqline</strong> &middot; Effective Date: December 14, 2026</p>
+      </div>
+    </header>
+
+    <main>
+      <section>
+        <h2>1. Overview</h2>
+        <p>
+          <strong>Tracker 1090</strong> (package ID <code>com.tracker1090.app</code>), developed by
+          <strong>Freqline</strong>, is an offline 1090 MHz ADS-B &amp; 978 MHz UAT aircraft radar app
+          for Android. It does <strong>not</strong> require an account, includes <strong>no</strong> ads or
+          analytics SDKs, and does <strong>not</strong> collect, store, sell, or share personal data on any server.
+        </p>
+      </section>
+
+      <section>
+        <h2>2. Data Processing on Your Device</h2>
+        <p>All radio signal decoding, aircraft tracking, and settings storage occur locally on your device:</p>
+        <ul>
+          <li><strong>Location (Optional GPS):</strong> Used solely on-device to center the radar map, decode compact ADS-B CPR positions accurately, and calculate distance, bearing, and sky elevation to nearby aircraft. Your coordinates are <strong>never</strong> transmitted to Freqline or any third party.</li>
+          <li><strong>USB Host / OTG Access:</strong> Used strictly to communicate with compatible RTL-SDR USB radio receivers plugged into your device.</li>
+          <li><strong>Local Network (Wi-Fi / LAN):</strong> Used only if you manually connect to an <code>rtl_tcp</code> server, a local Raspberry Pi (<code>dump1090</code>/<code>tar1090</code>), or a compatible local LAN radar station on your private Wi-Fi network.</li>
+          <li><strong>Foreground Service &amp; Notifications:</strong> Used only to keep live USB RTL-SDR or local network reception running smoothly while you monitor aircraft, displaying an ongoing status notification.</li>
+          <li><strong>App Preferences:</strong> Your display preferences, unit choices, and offline map cache are stored locally on your device using Android's standard private app storage.</li>
+        </ul>
+      </section>
+
+      <section>
+        <h2>3. Optional Online Requests (Disabled in Strict Offline Mode)</h2>
+        <p>
+          Tracker 1090 includes an embedded offline aircraft database, vector world map, and airport directory
+          so it works with zero internet access. If you choose to use the app while connected to the internet
+          (and <em>Strict Offline Mode</em> is turned off), the app may make direct, anonymous HTTPS requests to:
+        </p>
+        <ul>
+          <li><strong>OpenStreetMap Tile Servers:</strong> To fetch visual map tiles for the area you view on screen and cache them locally on your device.</li>
+          <li><strong>adsbdb.com Public Aviation API:</strong> To fetch optional aircraft photos and route information for a specific aircraft ICAO hex code / callsign you tap to inspect.</li>
+        </ul>
+        <p>
+          No personal identifiers, device IDs, or user location coordinates are included in aircraft lookup requests.
+          Enabling <strong>Strict Offline Mode</strong> in Settings completely disables all external internet traffic.
+        </p>
+      </section>
+
+      <section>
+        <h2>4. Third-Party SDKs, Ads &amp; Analytics</h2>
+        <p>
+          Tracker 1090 contains <strong>no</strong> advertising networks, <strong>no</strong> behavioral tracking,
+          and <strong>no</strong> third-party analytics SDKs.
+        </p>
+      </section>
+
+      <section>
+        <h2>5. Children's Privacy</h2>
+        <p>
+          Tracker 1090 does not knowingly collect personal information from anyone, including children under the age of 13.
+        </p>
+      </section>
+
+      <section>
+        <h2>6. Changes to This Policy</h2>
+        <p>
+          If future updates introduce new features affecting data handling, this Privacy Policy will be updated
+          here with a new effective date prior to release.
+        </p>
+      </section>
+
+      <section>
+        <h2>7. Contact Us</h2>
+        <p>
+          If you have any questions or privacy requests regarding Tracker 1090, please contact <strong>Freqline</strong> at:<br />
+          <a href="mailto:freqline.apps@gmail.com">freqline.apps@gmail.com</a>
+        </p>
+      </section>
+
+      <section>
+        <h2>8. Terms of Use &amp; Aviation Safety Disclaimer</h2>
+        <ul>
+          <li><strong>Hobby &amp; Educational Use Only:</strong> Tracker 1090 is provided strictly for aviation enthusiasts, amateur radio hobbyists, and educational use. It <strong>MUST NOT</strong> be used for real-world aircraft navigation, collision avoidance, flight planning, or safety-of-life decisions.</li>
+          <li><strong>Radio Reception Compliance:</strong> Receiving 1090 MHz ADS-B or 978 MHz UAT radio signals may be subject to local telecommunications and aviation regulations. You are solely responsible for complying with applicable laws in your jurisdiction.</li>
+          <li><strong>Data &amp; Hardware Limitations:</strong> Aircraft positions, altitudes, registry records, maps, and optional online lookups may be incomplete, delayed, or inaccurate and depend on your external RTL-SDR receiver, antenna, and local RF conditions.</li>
+          <li><strong>No Warranty &amp; Limitation of Liability:</strong> Provided by Freqline &ldquo;AS IS&rdquo; without warranties of any kind, express or implied. To the maximum extent permitted by law, Freqline shall not be liable for any direct, indirect, incidental, or consequential damages arising from use or inability to use the app.</li>
+        </ul>
+      </section>
+
+      <section>
+        <h2>9. Open Source Licenses &amp; Data Attributions</h2>
+        <ul>
+          <li><strong>OpenStreetMap:</strong> Map tiles &copy; <a href="https://www.openstreetmap.org/copyright">OpenStreetMap contributors</a>, licensed under ODbL 1.0.</li>
+          <li><strong>Natural Earth &amp; OurAirports:</strong> Embedded 50m vector coastlines/borders (<a href="https://www.naturalearthdata.com/">naturalearthdata.com</a>) and global airport directory (<a href="https://ourairports.com/">ourairports.com</a>) - Public Domain.</li>
+          <li><strong>adsbdb.com:</strong> Optional online aircraft photo &amp; route lookup (<a href="https://adsbdb.com/">adsbdb.com</a>).</li>
+          <li><strong>osmdroid, AndroidX, Jetpack Compose &amp; Kotlin Standard Library:</strong> Licensed under the Apache License 2.0.</li>
+          <li><strong>libusb 1.0.27:</strong> Licensed under the GNU Lesser General Public License v2.1 (<code>LGPL-2.1</code> - <a href="https://libusb.info/">libusb.info</a>).</li>
+          <li><strong>rtl-sdr-blog / librtlsdr:</strong> Licensed under the GNU General Public License v2.0 (<code>GPL-2.0</code> - <a href="https://github.com/rtlsdrblog/rtl-sdr-blog">github.com/rtlsdrblog/rtl-sdr-blog</a>).</li>
+        </ul>
+      </section>
+    </main>
+
+    <footer>
+      &copy; 2026 Freqline &middot; Tracker 1090 (com.tracker1090.app)
+    </footer>
+  </div>
+</body>
+</html>
